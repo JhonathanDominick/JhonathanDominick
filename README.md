@@ -1,20 +1,14 @@
 # Olá, eu sou Jhonathan Dominick
 
-Desenvolvedor Backend Java focado em construir APIs REST seguras, regras de negócio testáveis e serviços fáceis de executar e manter.
+Desenvolvedor back-end Java com foco em APIs REST, regras de negócio e testes automatizados.
 
-Atualmente desenvolvo o **RockerPilates**, um sistema real de gestão para estúdio de pilates com Java 21, Spring Boot, PostgreSQL, BFF, Next.js e Docker.
+[LinkedIn](https://www.linkedin.com/in/jhonatan-dominick-013a36326/) · [E-mail](mailto:jhonathandominickdemelo@gmail.com)
 
-[LinkedIn](https://linkedin.com/in/jhonathan-dominick-013a36326) · [E-mail](mailto:jhonathandominickdemelo@gmail.com)
+## Rocker Pilates
 
-## Projeto atual
+Desenvolvo uma aplicação para um estúdio de pilates. A V1 em produção inclui o site institucional e um painel autenticado para atualizar conteúdo e moderar depoimentos. O back-end usa Java 21, Spring Boot, PostgreSQL e Flyway, com um BFF entre o frontend e os serviços internos.
 
-### [RockerPilates](https://github.com/JhonathanDominick/rockepilates)
-
-Sistema full stack com foco principal no backend. A solução reúne autenticação separada para administradores e alunos, gestão de assinaturas e pagamentos, migrações com Flyway, resiliência entre serviços e execução local com Docker Compose.
-
-**Backend:** Java 21, Spring Boot, Spring Security, PostgreSQL, Flyway, JWT, Resilience4j, Gradle, JUnit 5, Mockito, Testcontainers e JaCoCo.
-
-**Frontend:** Next.js, TypeScript e Tailwind CSS.
+[Site em produção](https://rockerpilates.com/) · [Código](https://github.com/JhonathanDominick/rockepilates) · [Arquitetura](https://github.com/JhonathanDominick/rockepilates#arquitetura) · [Testes automatizados](https://github.com/JhonathanDominick/rockepilates/blob/main/.github/workflows/quality.yml)
 
 ## Stack principal
 
@@ -37,5 +31,5 @@ Busco oportunidades como **Desenvolvedor Backend Java Júnior**, contribuindo co
 
 ## Contato
 
-- [LinkedIn](https://linkedin.com/in/jhonathan-dominick-013a36326)
+- [LinkedIn](https://www.linkedin.com/in/jhonatan-dominick-013a36326/)
 - [jhonathandominickdemelo@gmail.com](mailto:jhonathandominickdemelo@gmail.com)
